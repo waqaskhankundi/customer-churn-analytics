@@ -95,9 +95,9 @@ def show_about_page():
 
         # Actionable professional networking channels
         st.info("🌐 **Connect & Collaborate:**")
-        st.markdown("- **GitHub Portfolio:** [://github.com](https://github.com)")
+        st.markdown("- **GitHub Portfolio:** [https://github.com/waqaskhankundi)")
         st.markdown("- **LinkedIn Connect:** [://linkedin.com](https://linkedin.com)")
-        st.markdown("- **Contact Email:** `waqas.khan@example.com`` ")
+        st.markdown("- **Contact Email:** `muhammadwaqaskhankundi@gmail.com`` ")
 
     st.markdown("---")
     st.caption("Customer Churn Analytics Ecosystem © 2026 | Built for Scale.")
