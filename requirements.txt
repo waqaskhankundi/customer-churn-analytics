@@ -1,0 +1,14 @@
+# Core UI Framework
+streamlit==1.32.0
+
+# Data Engineering & Matrix Analytics
+pandas==2.2.0
+numpy==1.26.3
+
+# Advanced Interactive Visualizations
+plotly==5.18.0
+
+# Statistical Modeling & Evaluation Graphics
+matplotlib==3.8.2
+seaborn==0.13.2
+scikit-learn==1.4.0
